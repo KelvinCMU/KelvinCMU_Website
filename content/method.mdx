@@ -1,0 +1,13 @@
+## From quotes to a surface
+
+The example starts with 42 synthetic quotes at seven strikes and six expiries. A bicubic spline interpolates annualized volatility on a monthly grid. At a fixed expiry, the curve dips near the forward and rises toward the wings.
+
+## Reading the axes
+
+Strike is expressed as a percentage of the forward price $F_T$. A value of 100 means the option is at the money forward.
+
+$$
+x = 100\frac{K}{F_T}, \qquad T = \frac{\text{months}}{12}
+$$
+
+The spline matches the input quotes but does not enforce absence of arbitrage. Check call price convexity and calendar spreads before using the surface to infer densities or local volatility.

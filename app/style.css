@@ -1,0 +1,48 @@
+@import "tailwindcss";
+body {
+  background: #f7f8f4;
+  color: #142f30;
+  font-family: Arial, sans-serif;
+}
+small {
+  font: 600 11px monospace;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #18685d;
+}
+h1,
+h2 {
+  font-family: Georgia, serif;
+  letter-spacing: -0.045em;
+  line-height: 1.08;
+}
+h1 {
+  font-size: clamp(44px, 6vw, 76px);
+  margin: 16px 0;
+}
+h2 {
+  font-size: 34px;
+  margin: 32px 0 14px;
+}
+p {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 64ch;
+  color: #536565;
+}
+a:hover {
+  text-decoration: underline;
+}
+button {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 7px 14px;
+}
+button[aria-pressed="true"] {
+  background: #124f49;
+  color: white;
+}
+.katex-display {
+  overflow-x: auto;
+  padding: 12px;
+}
